@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harim-senior-chicken-meal-notes.onrender.com/sitemap.xml
